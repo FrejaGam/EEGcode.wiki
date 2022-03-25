@@ -1,5 +1,5 @@
 # Matlab (preprocessing)
-Open the script fullfile_SSVEP.m, the first four code blocks are the same as for ERP and gating.
+Open the script fullfile_SSVEP_prepro.m, the first four code blocks are the same as for ERP and gating.
 
 In the first block the data is loaded in and parsed, and the sampling frequency is extracted from the .edf as fs
 
