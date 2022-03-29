@@ -1,5 +1,5 @@
 # Matlab (preprocessing)
-Open the script fullfile_gating.m
+Open the script 2_1_fullfile_gating.m
 
 The first block is the same as for ERP, it will ask for the datafile and load it.
 
@@ -20,7 +20,7 @@ The eighth block draws the different ISIs for one channel. These should all have
 The last block is for saving the ERP data and printing the number of artifact rejected trials (can be copy-pasted to an excel file). The ID variable is set to extract the animal number from the name of the .edf file. The path1 variable can be used to specify the path for the saved file. The variable IDs can be used to add a suffix related to experiment such as batch or other relevant info. The suffix should be the same for data that needs to be averaged.
 
 # Matlab (group level analysis)
-Open the script Averaging_gating.m (this script calls the function shadederrorbars.m)
+Open the script 2_2_Averaging_gating.m (this script calls the function shadederrorbars.m)
 This script is very similar to the averaging script for ERP. The primary difference is the length of the time vector T.
 
 The first block loads data with the relevant name suffix written in line 11, the asterix * is a placeholder.
