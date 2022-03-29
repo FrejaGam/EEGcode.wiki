@@ -22,6 +22,33 @@ Block eight same as six
 Block nine saves the new created colormaps.
 
 # Matlab (permutation analysis)
-Permutation is made as a control for the effects, this is done for each batch in script perm and then saved in one folder for the entire study.
+*Permutation is made as a control for the effects, this is done for each batch in script perm and then saved in one folder for the entire study.*
 
-Next the files are read into one script and a z-map is created to threshold the differences that significant relative to the random permutation.
+Open the script Averaging_SS_perm.m
+
+The first block loads the data along with parameters such as the time window and frequency range used for the convolution in the previous script fullfile_SSVEP.m
+
+The second block loads the data from the relevant channels into one big array.
+
+The third block does 100 random permutations and assignments of data into groups. Essentially the data is randomly assigned to the groups to act as a control for random effects.
+
+The fourth block calculates the difference between test groups and control group for the randomly assigned data. This will be referred to as the Fake data going forward. The means and standard deviations are computed for the Fake groups.
+
+The fifth block computes significant clusters, based on z-statistics, in the Fake data and plots a histogram of the sizes, with the threshold as a red line. The threshold is saved into the final structure S which will be saved in the next block.
+
+The sixth block, the means of the real groups are computed and so is the difference between the test groups and control group. This is all put into S and saved.
+
+The last line of code is an example for how to plot a colour map of the computed mean differences.
+
+*Next the files for all batches are read into one script and a z-map is created to threshold the differences that significant relative to the random permutation.*
+
+Open the script Averaging_SS_perm.m
+
+The first block loads each of the data files created in the previous script, and load all parameters.
+
+The second block creates a figure of the same condition for each batch.
+
+The third and fourth block concatenates the data from the batched into each test group and makes figures of the experimental conditions.
+
+The fifth and sixth block does the z-statistics for the real and fake data. Then the number of significant islands are found and visualised in a figure. 
+
