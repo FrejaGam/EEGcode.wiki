@@ -1,7 +1,7 @@
 This page describes the pipeline for analysing SSVEP (steady-state) VEP data with three different experimental conditions and three groups. The analysis will also apply to ASSR data and chirps (both visual and auditory). However, the number of experimental conditions (stimuli) might need to be changed, along with time window and freqeuncy range.
 
 # Matlab (preprocessing)
-Open the script fullfile_SSVEP_prepro.m, the first four code blocks are the same as for ERP and gating.
+Open the script 3_1_fullfile_SSVEP_prepro.m, the first four code blocks are the same as for ERP and gating.
 
 In the first block the data is loaded in and parsed, and the sampling frequency is extracted from the .edf as fs
 
@@ -26,9 +26,9 @@ Block nine saves the new created colormaps.
 # Matlab (permutation analysis)
 *Permutation is made as a control for the effects, this is done for each batch in script perm and then saved in one folder for the entire study.*
 
-Open the script Averaging_SS_perm.m
+Open the script 3_2_Averaging_SS_perm.m
 
-The first block loads the data along with parameters such as the time window and frequency range used for the convolution in the previous script fullfile_SSVEP.m
+The first block loads the data along with parameters such as the time window and frequency range used for the convolution in the previous script 3_1_fullfile_SSVEP.m
 
 The second block loads the data from the relevant channels into one big array.
 
@@ -44,7 +44,7 @@ The last line of code is an example for how to plot a colour map of the computed
 
 *Next the files for all batches are read into one script and a z-map is created to threshold the differences that significant relative to the random permutation.*
 
-Open the script Averaging_SS_perm_ave.m
+Open the script 3_3_Averaging_SS_perm_ave.m
 
 The first block loads each of the data files created in the previous script, and load all parameters.
 
