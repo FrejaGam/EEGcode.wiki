@@ -1,3 +1,5 @@
+This page describes the pipeline for analysing SSVEP (steady-state) VEP data with three different experimental conditions and three groups. The analysis will also apply to ASSR data and chirps (both visual and auditory). However, the number of experimental conditions (stimuli) might need to be changed, along with time window and freqeuncy range.
+
 # Matlab (preprocessing)
 Open the script fullfile_SSVEP_prepro.m, the first four code blocks are the same as for ERP and gating.
 
