@@ -42,7 +42,7 @@ The last line of code is an example for how to plot a colour map of the computed
 
 *Next the files for all batches are read into one script and a z-map is created to threshold the differences that significant relative to the random permutation.*
 
-Open the script Averaging_SS_perm.m
+Open the script Averaging_SS_perm_ave.m
 
 The first block loads each of the data files created in the previous script, and load all parameters.
 
