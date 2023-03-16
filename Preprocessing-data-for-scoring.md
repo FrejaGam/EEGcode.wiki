@@ -20,4 +20,4 @@ Fourth section plots the raw signal and the cleaned signal.
 
 Fifth section plots the signal with Accuplot, which makes a spectrogram, a cumulated EMG signal, *(motion sensor data)* and the filtered signal in the bottom.
 
-The last section is for saving either the filtered signal *1a* or a data structure containing the filtered signal and motion sensor data *1b*
+The last section is for saving either the filtered signal **1a** or a data structure containing the filtered signal and motion sensor data **1b**
