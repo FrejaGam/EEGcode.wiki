@@ -6,9 +6,9 @@ There are two preprocessing scripts:
 
 # Script structure of both scripts
 
-*(1a calls: blockEdfLoad.m, parse_taini_edf_annotations.m, filterEEG.m and accusleep_small.m)
+*(1a calls: blockEdfLoad.m, parse_taini_edf_annotations.m, filterEEG.m and accusleep_small.m)*
 
-(1b calls: filterEEG.m and accuplot.m)*
+*(1b calls: filterEEG.m and accuplot.m)*
 
 First section loads the data file
 
