@@ -74,4 +74,4 @@ Twelfth section visualises frames of interest
 # Distributing data
 The script *Distribute_epoch.m* loop over the folder of the label files and the preprocessed data. It first loads the label files from the scoring, the data from the preprocessing and distributes the preprocessed data into a cell according to the label. Then writes everything into a structure and saves it per individual file.
 
-Once the data has distributed into states analysis of Coherence, DFA/fEI, FOOOF, and PACz can be done according to state.
+Once the data has distributed into states analysis of Coherence, DFA/fEI, [FOOOF](https://fooof-tools.github.io/fooof/#), and PACz can be done according to state.
