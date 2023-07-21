@@ -44,6 +44,7 @@ Fifth section scores the awake states. This loop first checks boundaries for noi
 - a: awake/active, high delta 
 - b: awake, independent of activity, high theta 
 - c: awake/inactive, high alpha
+
 There are two extra labels N (noise) for data that is out of bounds and U (unscored) for data that does not fit any of the definitions above.
 Figure 6 plots the labels as ASCII a=97, b=98, c=99, N= 78.
 ![image](https://github.com/FrejaGam/EEGcode/assets/18525253/6f99ffd2-ef2a-4bb5-a638-600c9ad008e6)
@@ -55,6 +56,7 @@ Seventh section scores the sleep states. Similar to the 5th section, boundaries 
 - m: high power in the low delta band
 - n: less power
 - o: least power of the sleep epoch
+
 The label U and N are included here as well.
 Figure 8 plots all labels from both awake and sleep.
 ![image](https://github.com/FrejaGam/EEGcode/assets/18525253/d0e0a438-c5e4-459f-9df9-fc7be65cfd01)
