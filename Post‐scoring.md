@@ -1,0 +1,3 @@
+After the scoring of vigilance states there are a number of options some include: statistics on the labels themselves other could be more advanced signal processing such as computing coherence, phase-amplitude coupling (PAC), detrended fluctuation analysis (DFA), [Fitting Oscillations and One Over f (FOOOF)](https://fooof-tools.github.io/fooof/), functional excitation-inhibition balance (fE/I) and specifically for sleep then sleep spindles can be detected and analysed. There are many more options, but these are either described on linked to in this wiki.
+
+## Coherence
